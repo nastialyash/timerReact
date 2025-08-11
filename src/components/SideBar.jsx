@@ -51,6 +51,14 @@ function SideBar(){
               </Link> ,
               label: 'Login',
             },
+            {
+              key: '5',
+              icon:
+              <Link to={"/timer"}>
+                  <LoginOutlined />,
+              </Link> ,
+              label: 'Timer',
+            },
           ]}
         />
       </Sider>
